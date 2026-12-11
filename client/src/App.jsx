@@ -34,7 +34,7 @@ function App() {
 
   return (
     <Layout>  
-      <Header title="Student Hub" subtitle="Manage your students" count={students.length}/>
+      <Header title="Student Hub" subtitle="Student Hub 2026" count={students.length}/>
       <StatsBar total={students.length} enrolled={students.filter(student => student.enrolled).length}></StatsBar>
       <AddStudentForm onAdd={handleAdd}></AddStudentForm>
       <button onClick={() => setStudents([...students].sort((a, b) => b.grade - a.grade))}>Sort by grade</button>      <StudentList students={students} onDelete={handleDelete} onHandleEnrolled={handleToggleEnrolled}/>
